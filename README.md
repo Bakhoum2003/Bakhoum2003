@@ -16,7 +16,7 @@
 
 ## À propos
 
-Je suis **Muhammadou Lahi**, développeur Web et Mobile en formation chez **Bakeli**. Passionné par la programmation et les technologies numériques, j'aime concevoir des solutions qui répondent à des besoins concrets.
+Je suis **Bakhoum Mohamed**, développeur Web et Mobile en formation chez **Bakeli**. Passionné par la programmation et les technologies numériques, j'aime concevoir des solutions qui répondent à des besoins concrets.
 
 Je m'intéresse au développement **Frontend**, **Backend** et **Mobile**, à la conception d'applications Web, ainsi qu'à l'architecture logicielle et aux bases de données. Je poursuis mon apprentissage au fil des projets et des nouvelles technologies.
 
