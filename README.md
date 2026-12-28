@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./profile-banner.svg" alt="Bannière de Muhammadou Lahi, développeur Full Stack Web et Mobile" width="100%" />
+  <img src="./profile-banner.svg" alt="Bannière de Bakhoum Mohamed, développeur Full Stack Web et Mobile" width="100%" />
 </p>
 
 <p align="center">
@@ -24,7 +24,7 @@ Je m'intéresse au développement **Frontend**, **Backend** et **Mobile**, à la
 
 ## Technologies & outils
 
-Les icônes ci-dessous représentent des technologies que j'explore ou utilise dans mes projets. Leur présence ne signifie pas que je les maîtrise toutes.
+
 
 <p align="center"><strong>Frontend</strong></p>
 <p align="center"><img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind&perline=5" alt="Logos : HTML5, CSS3, JavaScript, React et Tailwind CSS" /></p>
@@ -36,10 +36,10 @@ Les icônes ci-dessous représentent des technologies que j'explore ou utilise d
 <p align="center"><img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,firebase&perline=4" alt="Logos : MySQL, PostgreSQL, MongoDB et Firebase" /></p>
 
 <p align="center"><strong>Langages</strong></p>
-<p align="center"><img src="https://skillicons.dev/icons?i=js,php,python,ts,rust&perline=5" alt="Logos : JavaScript, PHP, Python, TypeScript et Rust" /></p>
+<p align="center"><img src="https://skillicons.dev/icons?i=js,php,python,ts&perline=5" alt="Logos : JavaScript, PHP, Python, TypeScript " /></p>
 
 <p align="center"><strong>Outils & environnement</strong></p>
-<p align="center"><img src="https://skillicons.dev/icons?i=git,github,vscode,docker,postman,figma&perline=6" alt="Logos : Git, GitHub, VS Code, Docker, Postman et Figma" /></p>
+<p align="center"><img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma&perline=6" alt="Logos : Git, GitHub, VS Code, Postman et Figma" /></p>
 
 ## Statistiques GitHub
 
