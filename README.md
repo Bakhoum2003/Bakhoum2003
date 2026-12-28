@@ -48,11 +48,11 @@ Les icônes ci-dessous représentent des technologies que j'explore ou utilise d
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Bakhoum2003&show_icons=true&include_all_commits=true&hide_border=true&bg_color=00000000&title_color=0F766E&text_color=334155&icon_color=0F766E" alt="Statistiques GitHub de Bakhoum2003 : commits, étoiles et contributions disponibles" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Bakhoum2003&theme=github" alt="Statistiques GitHub de Bakhoum2003 : commits, étoiles et contributions disponibles" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bakhoum2003&layout=compact&langs_count=6&hide_border=true&bg_color=00000000&title_color=0F766E&text_color=334155" alt="Langages les plus utilisés dans les dépôts publics de Bakhoum2003" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Bakhoum2003&theme=github" alt="Répartition des langages utilisés dans les dépôts publics de Bakhoum2003" />
 </p>
 
 <p align="center">
