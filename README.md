@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:0F766E&height=220&section=header&text=Muhammadou%20Lahi&fontSize=48&fontColor=F8FAFC&fontAlignY=38&desc=FULL%20STACK%20WEB%20%26%20MOBILE%20DEVELOPER&descAlignY=60&descSize=16" alt="Bannière de profil de Muhammadou Lahi, développeur Full Stack Web et Mobile" width="100%" />
+  <img src="./profile-banner.svg" alt="Bannière de Muhammadou Lahi, développeur Full Stack Web et Mobile" width="100%" />
 </p>
 
 <p align="center">
