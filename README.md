@@ -1,6 +1,8 @@
 <p align="center">
-  <img src="./profile-banner.svg" alt="Bannière de Bakhoum Mohamed, développeur Full Stack Web et Mobile" width="100%" />
+  <img src="./assets/profile/developer-animation.gif" alt="Bakhoum Mohamed en train de coder dans un environnement futuriste" width="650" />
 </p>
+
+<h1 align="center">Bakhoum Mohamed</h1>
 
 <p align="center">
   <strong>Full Stack Web &amp; Mobile Developer</strong><br />
@@ -24,8 +26,6 @@ Je m'intéresse au développement **Frontend**, **Backend** et **Mobile**, à la
 
 ## Technologies & outils
 
-
-
 <p align="center"><strong>Frontend</strong></p>
 <p align="center"><img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind&perline=5" alt="Logos : HTML5, CSS3, JavaScript, React et Tailwind CSS" /></p>
 
@@ -36,7 +36,7 @@ Je m'intéresse au développement **Frontend**, **Backend** et **Mobile**, à la
 <p align="center"><img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,firebase&perline=4" alt="Logos : MySQL, PostgreSQL, MongoDB et Firebase" /></p>
 
 <p align="center"><strong>Langages</strong></p>
-<p align="center"><img src="https://skillicons.dev/icons?i=js,php,python,ts&perline=5" alt="Logos : JavaScript, PHP, Python, TypeScript " /></p>
+<p align="center"><img src="https://skillicons.dev/icons?i=js,php,python,ts&perline=5" alt="Logos : JavaScript, PHP, Python et TypeScript" /></p>
 
 <p align="center"><strong>Outils & environnement</strong></p>
 <p align="center"><img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma&perline=6" alt="Logos : Git, GitHub, VS Code, Postman et Figma" /></p>
@@ -50,6 +50,8 @@ Je m'intéresse au développement **Frontend**, **Backend** et **Mobile**, à la
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Bakhoum2003&theme=github" alt="Statistiques GitHub de Bakhoum2003 : commits, étoiles et contributions disponibles" />
 </p>
+
+### Langages les plus utilisés
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Bakhoum2003&theme=github" alt="Répartition des langages utilisés dans les dépôts publics de Bakhoum2003" />
@@ -90,7 +92,7 @@ Application de gestion pharmaceutique avec interface Web et API REST.
 ## Contact
 
 <p align="center">
-  <a href="https://github.com/Bakhoum2003"><img src="https://img.shields.io/badge/GitHub-Visiter%20mon%20profil-181717?style=flat&logo=github&logoColor=white" alt="Visiter le profil GitHub de Muhammadou Lahi" /></a>
+  <a href="https://github.com/Bakhoum2003"><img src="https://img.shields.io/badge/GitHub-Visiter%20mon%20profil-181717?style=flat&logo=github&logoColor=white" alt="Visiter le profil GitHub de Bakhoum Mohamed" /></a>
 </p>
 
 <p align="center"><sub>En apprentissage continu, un projet et une idée à la fois.</sub></p>
