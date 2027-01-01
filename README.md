@@ -67,10 +67,9 @@ Je m'intéresse au développement **Frontend**, **Backend** et **Mobile**, à la
 
 ## Projets sélectionnés
 
-### [Lawpikine](https://github.com/Bakhoum2003/Lawpikine)
-Boutique en ligne full-stack avec frontend React/Vite et backend Node.js, Express et Prisma.
 
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat&logo=prisma&logoColor=white)
+
+
 
 ### [DUO CAPITAL](https://github.com/Bakhoum2003/DUO_CAPITAL)
 Application de gestion financière et commerciale conçue pour suivre cotisations, investissements et opérations d'un fonds commun. [Voir la démo](https://duo-capital-frontend.vercel.app).
